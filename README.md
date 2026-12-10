@@ -185,6 +185,7 @@ github-issue-copilot/
 │   │   └── llm_service.py
 │   │
 │   ├── init_db.py
+│   ├── schemas.py
 │   └── main.py
 │
 ├── frontend/
