@@ -2,6 +2,17 @@
 
 An AI-powered GitHub Issue Analyzer built using **Python, FastAPI, Streamlit, PostgreSQL, and Google Gemini**.
 
+## 🚀 Live Demo
+
+**Try the application here:**
+
+[GitHub Issues Copilot – Live Application](https://app-issue-copilot-pwbxbwyxdjk2c7sldiwxmf.streamlit.app/)
+
+**Backend API:** [FastAPI Backend](https://github-issue-copilot.onrender.com/)
+
+**API Documentation:** [Swagger UI](https://github-issue-copilot.onrender.com/docs)
+
+
 GitHub Issue Copilot helps developers understand, prioritize, and respond to GitHub issues using AI-generated analysis. It also supports human review, feedback collection, API usage tracking, and duplicate issue detection.
 
 > **Important:** AI-generated responses are suggestions. The application requires human review and approval and does not automatically post responses to GitHub.
