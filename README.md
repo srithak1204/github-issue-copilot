@@ -17,6 +17,27 @@ GitHub Issue Copilot helps developers understand, prioritize, and respond to Git
 
 > **Important:** AI-generated responses are suggestions. The application requires human review and approval and does not automatically post responses to GitHub.
 
+## Application Screenshots
+
+### Dashboard
+![Dashboard](screenshots/Screenshot%202026-12-10%20120115.png)
+
+### Gemini API usage
+![Gemini API usage1](screenshots/Screenshot%202026-12-10%20120956.png)
+![Gemini API usage2](screenshots/Screenshot%202026-12-10%20121141.png)
+![Gemini API usage3](screenshots/Screenshot%202026-12-10%20121208.png)
+
+### Issue Analysis
+![Issue Analysis1](screenshots/Screenshot%202026-12-10%20121330.png)
+![Issue Analysis2](screenshots/Screenshot%202026-12-10%20121355.png)
+![Issue Analysis3](screenshots/Screenshot%202026-12-10%20121417.png)
+![Issue Analysis4](screenshots/Screenshot%202026-12-10%20121355.png)
+![Issue Analysis4](screenshots/Screenshot%202026-12-10%20121438.png)
+
+### Duplicate Detection
+![Duplicate Detection](screenshots/Screenshot%202026-12-10%20121501.png)
+
+
 ## Features
 
 ### 1. GitHub Issue Retrieval
@@ -169,7 +190,18 @@ github-issue-copilot/
 │
 ├── frontend/
 │   └── app.py
+├── screenshots/
+│   ├── Screenshot 2026-12-10 120115.png
+│   ├── Screenshot 2026-12-10 120956.png
+│   ├── Screenshot 2026-12-10 121141.png
+│   ├── Screenshot 2026-12-10 121208.png
+│   ├── Screenshot 2026-12-10 121330.png
+│   ├── Screenshot 2026-12-10 121355.png
+│   ├── Screenshot 2026-12-10 121417.png
+│   ├── Screenshot 2026-12-10 121438.png
+│   └── Screenshot 2026-12-10 121501.png
 │
+├── README.md
 ├── requirements.txt
 └── .gitignore
 ```
