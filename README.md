@@ -185,8 +185,7 @@ github-issue-copilot/
 │   │   └── llm_service.py
 │   │
 │   ├── init_db.py
-│   ├── main.py
-│   └── .env
+│   └── main.py
 │
 ├── frontend/
 │   └── app.py
